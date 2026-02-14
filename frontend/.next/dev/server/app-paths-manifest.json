@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/sites/page": "app/sites/page.js",
+  "/tools/page": "app/tools/page.js",
+  "/transfers/page": "app/transfers/page.js",
+  "/workforce/page": "app/workforce/page.js"
+}
